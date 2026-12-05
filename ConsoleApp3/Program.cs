@@ -13,3 +13,16 @@ int[,] shelfCopies =
 
 Console.WriteLine(shelfCopies[1, 0]);
 #endregion
+#region Q3
+//Write a method called PrintWelcomeMessage that takes no parameters and prints "Welcome to the Library!".Call it from Main.
+static void PrintWelcomeMessage()
+{
+    Console.WriteLine("Welcome to the Library!");
+}
+
+static void Main()
+{
+    PrintWelcomeMessage();
+}
+
+#endregion
