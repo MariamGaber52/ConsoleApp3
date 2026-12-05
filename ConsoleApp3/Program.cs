@@ -26,3 +26,19 @@ static void Main()
 }
 
 #endregion
+#region Q4
+// Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code".
+class Book
+{
+    static void PrintBookTitle(string title)
+    {
+        Console.WriteLine("Book title: " + title);
+    }
+
+    static void Main(string[] args)
+    {
+        PrintBookTitle("Clean Code");
+    }
+}
+
+#endregion
