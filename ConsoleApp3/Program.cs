@@ -36,7 +36,16 @@
         AddBonusPages(pages);
 
         Console.WriteLine(pages);
-        #endregion 
+        #endregion
+
+        #region Q6
+        //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward. What do you expect to see, and why?
+        double[] discountPrices = { 25.5, 40.0 };
+
+        ApplyDiscount(discountPrices);
+
+        Console.WriteLine(discountPrices[0]);
+        #endregion
     }
 
     static void PrintWelcomeMessage()
@@ -52,5 +61,10 @@
     static void AddBonusPages(int pages)
     {
         pages = pages + 50;
+    }
+
+    static void ApplyDiscount(double[] prices)
+    {
+        prices[0] = prices[0] - 5;
     }
 }
