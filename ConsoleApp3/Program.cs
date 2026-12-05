@@ -46,6 +46,15 @@
 
         Console.WriteLine(discountPrices[0]);
         #endregion
+
+        #region Q7
+        //Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. Call it and print pages afterward. How is the result different from question 5?
+        int pagesByRef = 400;
+
+        AddBonusPagesByRef(ref pagesByRef);
+
+        Console.WriteLine(pagesByRef);
+        #endregion
     }
 
     static void PrintWelcomeMessage()
@@ -66,5 +75,10 @@
     static void ApplyDiscount(double[] prices)
     {
         prices[0] = prices[0] - 5;
+    }
+
+    static void AddBonusPagesByRef(ref int pages)
+    {
+        pages = pages + 50;
     }
 }
